@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="46" viewBox="0 0 214 46" role="img" aria-label="Telegram">
+  <rect x="1" y="1" width="212" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="17" cy="23" r="4" fill="#059669"/>
+  <text x="30" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Telegram</text>
+  <text x="30" y="34.5" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748B">@gfjak</text>
+  <g transform="translate(190,16) scale(0.9)"><path d="M5 11L11 5M6.2 5H11v4.8" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

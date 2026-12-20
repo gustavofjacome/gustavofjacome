@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-label="Gustavo Jácome — Desenvolvimento de Software e Infraestrutura">
+  <defs>
+    <pattern id="dotgrid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" opacity="0.85"/>
+    </pattern>
+    <linearGradient id="topglow-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="winclip-light">
+      <rect x="1" y="1" width="878" height="274" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    .live-dot { animation: pulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="878" height="274" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <g clip-path="url(#winclip-light)">
+    <rect x="0" y="36" width="880" height="240" fill="url(#dotgrid-light)" opacity="0.55"/>
+    <rect x="0" y="0" width="880" height="2.5" fill="url(#topglow-light)"/>
+    <rect x="0" y="2.5" width="880" height="34" fill="#F8FAFC"/>
+    <line x1="0" y1="36.5" x2="880" y2="36.5" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+
+  <!-- Terminal Window Dots -->
+  <circle cx="24" cy="20" r="5" fill="#E11D48" opacity="0.85"/>
+  <circle cx="42" cy="20" r="5" fill="#B45309" opacity="0.85"/>
+  <circle cx="60" cy="20" r="5" fill="#059669" opacity="0.85"/>
+
+  <!-- Titlebar -->
+  <text x="84" y="24" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#475569">poti$h — gustavo@ifrn:~</text>
+  <circle cx="718" cy="20" r="3.5" fill="#059669" class="live-dot"/>
+  <text x="729" y="24" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">TADS · Natal/RN</text>
+
+  <!-- LEFT COLUMN: Identity -->
+  <text x="32" y="72" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5"><tspan fill="#059669">gustavo@ifrn</tspan><tspan fill="#64748B">:</tspan><tspan fill="#0284C7">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#475569">whoami --verbose</tspan></text>
+
+  <text x="32" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#0F172A">Gustavo Jácome</text>
+  <text x="32" y="140" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500" fill="#0284C7">Desenvolvimento de Software &amp; Infraestrutura</text>
+
+  <text x="32" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Graduando em TADS no IFRN. Do baixo nível em C/C++, Assembly</text>
+  <text x="32" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">e shells próprios até sistemas web completos e infra em Linux.</text>
+
+  <!-- Interactive prompt bottom-left -->
+  <rect x="32" y="216" width="468" height="34" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <g transform="translate(42,225) scale(1.0)"><path d="M5.5 4L10 8l-4.5 4" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="62" y="237" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12"><tspan fill="#0F172A">ls -la ./projetos --sort=destaque </tspan><tspan fill="#0284C7" class="cursor">_</tspan></text>
+
+  <!-- RIGHT COLUMN: Neofetch / Sysinfo Box -->
+  <rect x="526" y="56" width="322" height="196" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="526" y="56" width="322" height="28" rx="9" fill="#F1F5F9"/>
+  <rect x="526" y="74" width="322" height="10" fill="#F1F5F9"/>
+  <line x1="526" y1="84" x2="848" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="542" y="74" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#0284C7">SYSINFO // NEOFETCH</text>
+  <text x="832" y="74" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">v2026.2</text>
+
+  <text x="542" y="109" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">USER</text>
+  <text x="606" y="109" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#0F172A">gustavofjacome</text>
+
+  <text x="542" y="133" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">HOST</text>
+  <text x="606" y="133" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#0F172A">IFRN · CNAT (TADS)</text>
+
+  <text x="542" y="157" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">ENV</text>
+  <text x="606" y="157" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#0F172A">Linux · Neovim · Docker</text>
+
+  <text x="542" y="181" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748B">SHELL</text>
+  <text x="606" y="181" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#059669">poti$h (custom C/C++)</text>
+
+  <line x1="542" y1="197" x2="832" y2="197" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Gold Award Pill inside sysinfo -->
+  <rect x="542" y="209" width="290" height="28" rx="5" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1"/>
+  <g transform="translate(550,216) scale(0.85)"><path d="M4 3h8v4a4 4 0 0 1-8 0V3Z" fill="none" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/><path d="M4 4.5H2.5a1.5 1.5 0 0 0 0 3H4M12 4.5h1.5a1.5 1.5 0 0 1 0 3H12M8 11v2.5M5.5 13.5h5" fill="none" stroke="#B45309" stroke-width="1.5" stroke-linecap="round"/></g>
+  <text x="569" y="227" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" fill="#B45309">WGTI 26.2 · 1º Hackathon &amp; PDS Web</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="246" viewBox="0 0 880 246" role="img" aria-label="Stack e Ferramentas">
+  <rect x="1" y="1" width="878" height="244" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Module 01: Linguagens -->
+  <rect x="16" y="16" width="418" height="106" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="16" y="28" width="3" height="16" rx="1.5" fill="#0284C7"/>
+  <text x="32" y="40" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">01 // LINGUAGENS</text>
+  <rect x="32" y="54" width="64" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="64.0" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Python</text>
+  <rect x="103" y="54" width="49" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="127.5" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Java</text>
+  <rect x="159" y="54" width="41" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="179.5" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">C++</text>
+  <rect x="207" y="54" width="26" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="220.0" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">C</text>
+  <rect x="240" y="54" width="95" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="287.5" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">JavaScript</text>
+  <rect x="342" y="54" width="26" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="355.0" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">R</text>
+  <rect x="32" y="82" width="80" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="72.0" y="96.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Assembly</text>
+
+  <!-- Module 02: Web & Interfaces -->
+  <rect x="446" y="16" width="418" height="106" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="446" y="28" width="3" height="16" rx="1.5" fill="#059669"/>
+  <text x="462" y="40" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#059669">02 // WEB &amp; INTERFACES</text>
+  <rect x="462" y="54" width="64" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="494.0" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Django</text>
+  <rect x="533" y="54" width="103" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="584.5" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Spring Boot</text>
+  <rect x="643" y="54" width="80" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="683.0" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Tailwind</text>
+  <rect x="730" y="54" width="87" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="773.5" y="68.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Bootstrap</text>
+  <rect x="462" y="82" width="95" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="509.5" y="96.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">HTML / CSS</text>
+
+  <!-- Module 03: Sistemas & Infra -->
+  <rect x="16" y="134" width="294" height="96" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="16" y="146" width="3" height="16" rx="1.5" fill="#B45309"/>
+  <text x="32" y="158" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#B45309">03 // SISTEMAS &amp; INFRA</text>
+  <rect x="32" y="168" width="56" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="60.0" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Linux</text>
+  <rect x="95" y="168" width="64" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="127.0" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Neovim</text>
+  <rect x="166" y="168" width="64" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="198.0" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Docker</text>
+  <rect x="237" y="168" width="41" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="257.5" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Git</text>
+  <rect x="32" y="196" width="118" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="91.0" y="210.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Shell / POSIX</text>
+
+  <!-- Module 04: Dados & Modelagem -->
+  <rect x="322" y="134" width="304" height="96" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="322" y="146" width="3" height="16" rx="1.5" fill="#7C3AED"/>
+  <text x="338" y="158" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#7C3AED">04 // DADOS &amp; MODELAGEM</text>
+  <rect x="338" y="168" width="95" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="385.5" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">PostgreSQL</text>
+  <rect x="440" y="168" width="64" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="472.0" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">SQLite</text>
+  <rect x="511" y="168" width="56" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="539.0" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Figma</text>
+  <rect x="338" y="196" width="87" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="381.5" y="210.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Astah UML</text>
+
+  <!-- Module 05: Hardware -->
+  <rect x="638" y="134" width="226" height="96" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="638" y="146" width="3" height="16" rx="1.5" fill="#E11D48"/>
+  <text x="654" y="158" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#E11D48">05 // HARDWARE</text>
+  <rect x="654" y="168" width="103" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="705.5" y="182.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Arduino Uno</text>
+  <rect x="654" y="196" width="164" height="22" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="736.0" y="210.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#334155">Raspberry Pi Pico W</text>
+</svg>

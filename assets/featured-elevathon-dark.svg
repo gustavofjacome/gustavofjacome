@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" aria-label="Águas Claras CM — 1º Lugar Hackathon Interdisciplinar DIATINF no WGTI 2026.2">
+  <defs>
+    <linearGradient id="awardbar-el-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="featclip-el-dark">
+      <rect x="1" y="1" width="878" height="178" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    .trophy-glow { animation: glow 3.2s ease-in-out infinite; }
+  </style>
+
+  <rect x="1" y="1" width="878" height="178" rx="12" fill="#131922" stroke="#303E50" stroke-width="1.2"/>
+
+  <g clip-path="url(#featclip-el-dark)">
+    <!-- Decorative hydrograph contour waves on right side (Rio Ceará-Mirim) -->
+    <path d="M 600 185 C 660 110, 725 140, 780 85 C 820 45, 855 65, 895 25" fill="none" stroke="#38BDF8" stroke-width="1.6" opacity="0.15"/>
+    <path d="M 625 190 C 685 125, 745 152, 800 98 C 838 62, 868 82, 905 45" fill="none" stroke="#38BDF8" stroke-width="1.3" opacity="0.15"/>
+    <path d="M 655 195 C 710 142, 765 166, 820 116 C 855 84, 880 100, 912 68" fill="none" stroke="#34D399" stroke-width="1.2" opacity="0.15"/>
+    <path d="M 690 200 C 740 160, 790 178, 840 135 C 870 110, 890 120, 918 94" fill="none" stroke="#FBBF24" stroke-width="1.1" opacity="0.15"/>
+    <rect x="0" y="0" width="5" height="180" fill="url(#awardbar-el-dark)"/>
+  </g>
+
+  <!-- Award Badge Top-Left -->
+  <rect x="32" y="21" width="388" height="26" rx="5" fill="#2B2009" stroke="#63460E" stroke-width="1"/>
+  <g class="trophy-glow"><g transform="translate(42,27) scale(0.85)"><path d="M4 3h8v4a4 4 0 0 1-8 0V3Z" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linejoin="round"/><path d="M4 4.5H2.5a1.5 1.5 0 0 0 0 3H4M12 4.5h1.5a1.5 1.5 0 0 1 0 3H12M8 11v2.5M5.5 13.5h5" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/></g></g>
+  <text x="61" y="38" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">1º LUGAR · HACKATHON DIATINF · WGTI 2026.2</text>
+
+  <!-- Repo Path Top-Right -->
+  <text x="832" y="38" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#38BDF8">eleva-systems/elevathon</text>
+  <g transform="translate(836,26) scale(0.9)"><path d="M5 11L11 5M6.2 5H11v4.8" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+  <!-- Title -->
+  <text x="32" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700"><tspan fill="#F1F5F9">Águas Claras CM</tspan><tspan font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="400" fill="#64748B">  // Hackathon Interdisciplinar</tspan></text>
+
+  <!-- Description -->
+  <text x="32" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Plataforma de monitoramento da qualidade da água da Bacia do Rio Ceará-Mirim (RN).</text>
+  <text x="32" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Painel da bacia, mapa interativo em GeoJSON, importação de planilhas e bot no Telegram.</text>
+
+  <!-- Tech Pills -->
+  <rect x="32" y="138" width="64" height="22" rx="5" fill="#18212E" stroke="#283546" stroke-width="1"/><text x="64.0" y="152.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#CBD5E1">Python</text>
+  <rect x="103" y="138" width="64" height="22" rx="5" fill="#18212E" stroke="#283546" stroke-width="1"/><text x="135.0" y="152.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#CBD5E1">Django</text>
+  <rect x="174" y="138" width="110" height="22" rx="5" fill="#18212E" stroke="#283546" stroke-width="1"/><text x="229.0" y="152.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#CBD5E1">Tailwind CSS</text>
+  <rect x="291" y="138" width="149" height="22" rx="5" fill="#18212E" stroke="#283546" stroke-width="1"/><text x="365.5" y="152.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#CBD5E1">Leaflet / GeoJSON</text>
+  <rect x="447" y="138" width="110" height="22" rx="5" fill="#18212E" stroke="#283546" stroke-width="1"/><text x="502.0" y="152.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.0" font-weight="500" fill="#CBD5E1">Telegram Bot</text>
+</svg>
