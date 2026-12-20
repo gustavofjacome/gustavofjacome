@@ -78,9 +78,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavofjacome/gustavofjacome/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gustavofjacome/gustavofjacome/output/pacman-contribution-graph.svg" />
-    <img alt="Gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/gustavofjacome/gustavofjacome/output/pacman-contribution-graph-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
+    <img alt="Gráfico de contribuições no GitHub" src="./assets/contributions-dark.svg" width="100%" />
   </picture>
 </div>
 

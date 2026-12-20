@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="214" height="46" viewBox="0 0 214 46" role="img" aria-label="Telegram">
-  <rect x="1" y="1" width="212" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
-  <circle cx="17" cy="23" r="4" fill="#059669"/>
-  <text x="30" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Telegram</text>
-  <text x="30" y="34.5" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748B">@gfjak</text>
-  <g transform="translate(190,16) scale(0.9)"><path d="M5 11L11 5M6.2 5H11v4.8" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="52" viewBox="0 0 216 52" role="img" aria-label="Telegram">
+  <rect x="1" y="1" width="214" height="50" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="10" y="11" width="30" height="30" rx="7" fill="#D1FAE5" stroke="#A7F3D0" stroke-width="1"/>
+  <g transform="translate(17,18) scale(1.0)"><path d="M13.8 2.8L2.2 7.4c-.5.2-.5.9 0 1.1l2.9 1.1 1.1 3.4c.1.4.6.5.9.2l1.6-1.6 3 2.2c.4.3 1 .1 1.1-.4L14.6 3.7c.1-.6-.3-1.1-.8-.9Z" fill="none" stroke="#059669" stroke-width="1.35" stroke-linejoin="round"/><path d="M5.1 9.6L11.5 5.4" fill="none" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/></g>
+  <text x="48" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Telegram</text>
+  <text x="48" y="37.5" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#64748B">@gfjak</text>
+  <g transform="translate(193,19) scale(0.9)"><path d="M5 11L11 5M6.2 5H11v4.8" fill="none" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>
